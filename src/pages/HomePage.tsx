@@ -14,7 +14,8 @@ import FeaturesSection from './HomePage/sections/Features';
 import TestimonialsSection from './HomePage/sections/Testimonials';
 import ContactSection from './HomePage/sections/Contact';
 
-export default function HomePage(): React.JSX.Element {
+
+import CredibilitySection from './HomePage/sections/Credibility';export default function HomePage(): React.JSX.Element {
   return (
 <StyleProvider siteBackground="aurora" heroBackground="horizonGlow" buttonVariant="stagger">
         <SiteBackgroundSlot />
@@ -22,6 +23,7 @@ export default function HomePage(): React.JSX.Element {
         
 
         <HeroSection />
+      <CredibilitySection />
 
         <ServicesSection />
 
