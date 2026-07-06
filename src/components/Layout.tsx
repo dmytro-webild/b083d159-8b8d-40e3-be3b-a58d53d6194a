@@ -10,7 +10,7 @@ export default function Layout() {
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarInline
-                logo="Luxury Dental"
+                logo="Dr. Glenn DuPont"
                 navItems={[
                   { name: "Services", href: "#services" },
                   { name: "About", href: "#about" },
