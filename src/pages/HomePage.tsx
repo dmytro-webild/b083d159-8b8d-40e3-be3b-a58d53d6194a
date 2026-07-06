@@ -18,7 +18,7 @@ export default function HomePage() {
           <HeroSplitKpi
             textAnimation="slide-up"
             tag="Excellence Since 2005"
-            title="Florida's Premier Luxury Dental Practice"
+            title="Florida's Premier Dr. Glenn DuPont Practice"
             description="Experience world-class cosmetic and restorative dentistry with cutting-edge technology and personalized care."
             primaryButton={{ text: "View Our Services", href: "#services" }}
             secondaryButton={{ text: "Book Your Visit", href: "#contact" }}
